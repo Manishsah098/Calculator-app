@@ -1,0 +1,9 @@
+# Auto-detect text files and normalize line endings to LF in the repository
+* text=auto
+
+# Ensure gradlew shell script always uses LF line endings
+gradlew text eol=lf
+
+# Ensure Windows batch files always use CRLF line endings
+*.bat text eol=crlf
+*.cmd text eol=crlf

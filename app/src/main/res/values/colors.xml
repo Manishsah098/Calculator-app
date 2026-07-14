@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen & Viewport Colors -->
+    <color name="bg_dark">#0F111E</color>
+    <color name="display_bg">#181B2B</color>
+
+    <!-- Keypad Colors -->
+    <color name="btn_number_bg">#1E2235</color>
+    <color name="btn_operator_bg">#292F4C</color>
+    <color name="btn_function_bg">#3D4566</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_purple">#9B6DFF</color>
+    <color name="accent_mint">#00D4AA</color>
+    <color name="accent_pink">#FF527F</color>
+
+    <!-- Text Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#8C97A9</color>
+    <color name="transparent">#00000000</color>
+</resources>

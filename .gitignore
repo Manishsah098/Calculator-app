@@ -1,0 +1,45 @@
+# Built-in Gradle/Android Studio ignores
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+.cxx/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Gradle files we want to ignore (caches/configuration)
+.gradle
+/build
+/captures
+.externalNativeBuild
+.navigation
+
+# OS files
+*.DS_Store
+*.swp
+*~
+
+# Android Studio local properties and key files
+local.properties
+signing.properties
+secrets.properties
+*.keystore
+!/key.properties
+
+# Log files
+*.log
+
+# Generated files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Crashlytics/Firebase generated files
+crashlytics/
+crashlytics-build.properties
+
+# Android Profiler output
+*.hprof
